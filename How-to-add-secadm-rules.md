@@ -19,7 +19,7 @@ Rules are written in JSON format, and are typically combined into a single file.
 
 Once rules are in appropriate location, simply issue:
 
-secadm load /usr/local/etc/secadm.rules
+    secadm load /usr/local/etc/secadm.rules
 
 Then run your program and see if things are O.K. If not, modify, rinse, and repeat. Once program works, its time for the final step:
 
