@@ -1,5 +1,3 @@
-# How to add secadm rules
-
 While it is documented in the hbsd-handbook, I figured it would help someone trying to apply secadm rules to hardened bsd.
 
 ## When to use secadm
