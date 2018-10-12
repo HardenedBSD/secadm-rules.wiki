@@ -23,3 +23,5 @@ secadm load /usr/local/etc/secadm.rules
 
 Then run your program and see if things are O.K. If not, modify, rinse, and repeat. Once program works, its time for the final step:
 
+See hardenedbsd manual for more information: [hardened bsd manual pages](https://hardenedbsd.org/~shawn/hbsd_handbook/book.html#hardenedbsd-secadm)
+
