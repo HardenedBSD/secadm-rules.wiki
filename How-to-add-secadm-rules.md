@@ -23,5 +23,9 @@ Once rules are in appropriate location, simply issue:
 
 Then run your program and see if things are O.K. If not, modify, rinse, and repeat. Once program works, its time for the final step:
 
-See hardenedbsd manual for more information: [hardened bsd manual pages](https://hardenedbsd.org/~shawn/hbsd_handbook/book.html#hardenedbsd-secadm)
+```shell
+ sysrc secadm_enable=YES
+ service secadm start
+```
 
+See hardenedbsd manual for more information: [hardened bsd manual pages](https://hardenedbsd.org/~shawn/hbsd_handbook/book.html#hardenedbsd-secadm)
